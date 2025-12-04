@@ -1,0 +1,5 @@
+{
+  "name": "Universal Translator",
+  "description": "An application to translate text, documents, and images into various languages using AI.",
+  "requestFramePermissions": []
+}
